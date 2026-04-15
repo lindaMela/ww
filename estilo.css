@@ -1,0 +1,52 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.tarjeta {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.imagen {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 2px solid purple;
+}
+
+/* 👇 AQUÍ ESTÁ LO IMPORTANTE DEL RETO */
+.estadisticas {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.estadisticas div {
+    flex: 1;
+}
+
+/* 📱 Responsive */
+@media (max-width: 480px) {
+    .estadisticas {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
